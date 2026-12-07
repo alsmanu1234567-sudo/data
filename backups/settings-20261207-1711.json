@@ -1,7 +1,7 @@
 {
  "format": "fw-settings-backup",
  "version": 1,
- "createdAt": "2026-12-07T17:11:47.709Z",
+ "createdAt": "2026-12-07T17:12:05.802Z",
  "areas": [
   "replies",
   "messages",
@@ -201,5 +201,5 @@
    ]
   }
  },
- "checksum": "2ac768ad0ce6f1329032ea16ce45de58"
+ "checksum": "6c89732b1205467fcd84909dcd29ed5b"
 }
